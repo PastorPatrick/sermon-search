@@ -218,7 +218,7 @@ function card({ s, score }) {
       <div class="rel"><span class="tag">${label(score)}</span><span class="meter" aria-hidden="true"><i style="width:${Math.round(Math.min(score, 1) * 100)}%"></i></span>
         <span class="mins">Comes up in about ${mins} of its ${s.w} minutes</span></div>
       <div class="links">
-        <a class="yt" href="${yt(s.i)}" target="_blank" rel="noopener">▶ Watch</a>
+        <a class="yt" href="${yt(s.i)}" target="_blank" rel="noopener">${s.ao ? "▶ YouTube (audio)" : "▶ Watch"}</a>
         ${s.p ? `<a href="${esc(s.p)}" target="_blank" rel="noopener">Podbean</a>` : ""}
         ${s.a ? `<a href="${esc(s.a)}" target="_blank" rel="noopener">Apple Podcasts</a>` : ""}
         ${s.sp ? `<a href="${esc(s.sp)}" target="_blank" rel="noopener">Spotify</a>` : ""}
