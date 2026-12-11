@@ -328,6 +328,8 @@ function card({ s, score, mode, label, why }) {
         ${s.p ? `<a href="${esc(s.p)}" target="_blank" rel="noopener">Podbean</a>` : ""}
         ${s.a ? `<a href="${esc(s.a)}" target="_blank" rel="noopener">Apple Podcasts</a>` : ""}
         ${s.sp ? `<a href="${esc(s.sp)}" target="_blank" rel="noopener">Spotify</a>` : ""}
+        ${s.g ? `<a href="guides/${s.i}/sermon-guide.pdf" target="_blank" rel="noopener">Sermon Guide</a>
+        <a href="guides/${s.i}/discussion-questions.pdf" target="_blank" rel="noopener">Discussion Questions</a>` : ""}
       </div>
       ${s.o.length ? `<div class="also">Also preached in ${s.o.map(([id, d]) =>
         `<a href="${yt(id)}" target="_blank" rel="noopener">${fmtDate(d)}</a>`).join(", ")}</div>` : ""}
